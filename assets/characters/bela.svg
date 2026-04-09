@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" width="150" height="188">
+  <defs>
+    <radialGradient id="bCheek" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9aa8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff9aa8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde4cf"/>
+      <stop offset="100%" stop-color="#f4c9a8"/>
+    </linearGradient>
+    <linearGradient id="bHair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a3318"/>
+      <stop offset="100%" stop-color="#2f1808"/>
+    </linearGradient>
+    <linearGradient id="bDress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2b3c2"/>
+      <stop offset="55%" stop-color="#e07f97"/>
+      <stop offset="100%" stop-color="#b8526d"/>
+    </linearGradient>
+    <linearGradient id="bCrown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="50%" stop-color="#e9b44c"/>
+      <stop offset="100%" stop-color="#a87014"/>
+    </linearGradient>
+    <filter id="bSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- shadow -->
+  <ellipse cx="80" cy="192" rx="48" ry="5" fill="#3d2b2b" opacity="0.18"/>
+
+  <!-- dress bell -->
+  <path d="M 52 112 Q 48 150 26 188 L 134 188 Q 112 150 108 112 Q 100 120 80 120 Q 60 120 52 112 Z" fill="url(#bDress)"/>
+  <!-- dress frills -->
+  <path d="M 26 188 Q 40 178 54 188 Q 68 178 80 188 Q 92 178 106 188 Q 120 178 134 188" fill="none" stroke="#fff4f6" stroke-width="2" opacity="0.8"/>
+  <path d="M 36 168 Q 80 150 124 168" stroke="#fff4f6" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <!-- dress sash -->
+  <path d="M 52 118 Q 80 128 108 118 L 108 124 Q 80 134 52 124 Z" fill="#c03d5c"/>
+  <circle cx="80" cy="123" r="3.5" fill="#ffe27a" stroke="#a87014" stroke-width="0.8"/>
+
+  <!-- arms -->
+  <g class="bela-arms">
+    <path d="M 52 112 Q 40 126 36 144 Q 38 150 44 148 Q 52 128 58 118 Z" fill="url(#bDress)"/>
+    <path d="M 108 112 Q 120 126 124 144 Q 122 150 116 148 Q 108 128 102 118 Z" fill="url(#bDress)"/>
+    <circle cx="40" cy="148" r="5" fill="url(#bSkin)"/>
+    <circle cx="120" cy="148" r="5" fill="url(#bSkin)"/>
+  </g>
+
+  <!-- hair back -->
+  <path d="M 38 60 Q 30 110 46 140 Q 52 120 52 100 Q 40 90 38 60 Z" fill="url(#bHair)"/>
+  <path d="M 122 60 Q 130 110 114 140 Q 108 120 108 100 Q 120 90 122 60 Z" fill="url(#bHair)"/>
+
+  <!-- neck -->
+  <rect x="73" y="96" width="14" height="12" fill="url(#bSkin)"/>
+
+  <!-- head -->
+  <ellipse cx="80" cy="66" rx="36" ry="38" fill="url(#bSkin)"/>
+
+  <!-- hair front bangs -->
+  <path d="M 44 54 Q 46 26 72 22 Q 92 18 116 36 Q 120 50 116 64 Q 108 44 96 46 Q 88 36 80 44 Q 72 38 64 48 Q 54 50 48 62 Q 44 60 44 54 Z" fill="url(#bHair)"/>
+  <!-- side hair wisps -->
+  <path d="M 46 64 Q 38 80 42 96 Q 48 82 48 66 Z" fill="#3a1e08"/>
+  <path d="M 114 64 Q 122 80 118 96 Q 112 82 112 66 Z" fill="#3a1e08"/>
+
+  <!-- crown -->
+  <g class="bela-crown">
+    <path d="M 56 26 L 62 12 L 68 22 L 74 8 L 80 22 L 86 8 L 92 22 L 98 12 L 104 26 L 56 26 Z" fill="url(#bCrown)" stroke="#7a4e0a" stroke-width="1.2"/>
+    <rect x="56" y="24" width="48" height="6" rx="2" fill="url(#bCrown)" stroke="#7a4e0a" stroke-width="1"/>
+    <circle cx="62" cy="14" r="2" fill="#ff6b9d" stroke="#7a4e0a" stroke-width="0.6"/>
+    <circle cx="80" cy="10" r="2.5" fill="#9ee7ff" stroke="#7a4e0a" stroke-width="0.6"/>
+    <circle cx="98" cy="14" r="2" fill="#ff6b9d" stroke="#7a4e0a" stroke-width="0.6"/>
+    <circle cx="80" cy="27" r="1.5" fill="#ffffff"/>
+  </g>
+
+  <!-- ears -->
+  <ellipse cx="46" cy="68" rx="4" ry="6" fill="url(#bSkin)"/>
+  <ellipse cx="114" cy="68" rx="4" ry="6" fill="url(#bSkin)"/>
+
+  <!-- cheeks -->
+  <ellipse cx="60" cy="76" rx="7" ry="5" fill="url(#bCheek)"/>
+  <ellipse cx="100" cy="76" rx="7" ry="5" fill="url(#bCheek)"/>
+
+  <!-- eyes with lashes -->
+  <g filter="url(#bSoft)">
+    <ellipse cx="66" cy="66" rx="5" ry="7" fill="#1a1018"/>
+    <ellipse cx="94" cy="66" rx="5" ry="7" fill="#1a1018"/>
+    <!-- iris -->
+    <circle cx="67" cy="67" r="3" fill="#6b3410"/>
+    <circle cx="95" cy="67" r="3" fill="#6b3410"/>
+    <!-- highlights -->
+    <circle cx="68" cy="63" r="1.8" fill="#fff"/>
+    <circle cx="96" cy="63" r="1.8" fill="#fff"/>
+    <circle cx="64" cy="69" r="0.9" fill="#fff"/>
+    <circle cx="92" cy="69" r="0.9" fill="#fff"/>
+  </g>
+  <!-- lashes -->
+  <path d="M 60 60 L 58 56 M 64 59 L 63 55 M 68 59 L 69 55 M 72 60 L 74 57" stroke="#1a1018" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 88 60 L 86 57 M 92 59 L 91 55 M 96 59 L 97 55 M 100 60 L 102 56" stroke="#1a1018" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- eyebrows -->
+  <path d="M 58 54 Q 66 50 72 54" stroke="#3e2510" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <path d="M 88 54 Q 94 50 102 54" stroke="#3e2510" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+  <!-- mouth (smile) -->
+  <path d="M 72 82 Q 80 90 88 82" stroke="#7a3a3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 74 83 Q 80 88 86 83 Q 80 86 74 83 Z" fill="#e07f97"/>
+
+  <!-- little flower in hand -->
+  <g transform="translate(40 146)">
+    <circle cx="0" cy="0" r="3" fill="#ffd9a0"/>
+    <circle cx="-3" cy="-2" r="2.5" fill="#fff0d6"/>
+    <circle cx="3" cy="-2" r="2.5" fill="#fff0d6"/>
+    <circle cx="-2" cy="3" r="2.5" fill="#fff0d6"/>
+    <circle cx="2" cy="3" r="2.5" fill="#fff0d6"/>
+    <circle cx="0" cy="0" r="1.2" fill="#e9b44c"/>
+  </g>
+</svg>
