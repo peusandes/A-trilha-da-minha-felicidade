@@ -38,7 +38,7 @@ const SPOTS = [
     quiz: {
       question: "Quando a gente começou a ficar sério?",
       options: ["31/12/2024", "01/01/2025", "14/02/2025"],
-      correct: 1,
+      correct: 0,
     },
   },
   {
